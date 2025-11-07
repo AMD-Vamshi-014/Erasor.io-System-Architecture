@@ -1,0 +1,17 @@
+# IDE files
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Database
+app.db
